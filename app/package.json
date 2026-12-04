@@ -1,0 +1,14 @@
+{
+  "name": "sonovision-quality-detectives",
+  "private": true,
+  "type": "module",
+  "version": "2.0.0",
+  "scripts": {
+    "build": "bun scripts/build-portable.mjs",
+    "verify": "bun scripts/verify-controlled-puzzles.mjs",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
